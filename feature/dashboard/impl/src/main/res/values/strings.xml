@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- DashboardScreen -->
+  <string name="dashboard_greeting">Hello, %1$s!</string>
+  <string name="dashboard_welcome_title">Welcome to Taxist Assistant</string>
+  <string name="dashboard_welcome_subtitle">Your AI-powered companion for everything</string>
+  <string name="dashboard_settings">Settings</string>
+
+  <!-- Feature Pills -->
+  <string name="feature_chat">Chat</string>
+  <string name="feature_tools">Tools</string>
+  <string name="feature_vision">Vision</string>
+  <string name="feature_search">Search</string>
+</resources>

@@ -1,0 +1,73 @@
+# Detekt configuration file
+# You can find more information about the configuration options at:
+# https://detekt.dev/docs/introduction/configurations
+
+# Global options
+failFast: false
+
+# Rule sets & rules
+# You can activate or deactivate rule sets and individual rules here.
+# By default, all rule sets and rules are active.
+
+# Example of disabling a rule set:
+# style:
+#   active: false
+
+# Example of disabling a specific rule:
+# style:
+#   MagicNumber:
+#     active: false
+
+# Complexity rule set
+complexity:
+  TooManyFunctions: 20 # default is 11
+  LongParameterList: 8 # default is 6
+  LongMethod: 60       # default is 30
+
+# Style rule set
+style:
+  MaxLineLength: 120
+  ReturnCount: 5
+  # For other style rules, refer to Detekt documentation
+
+# Potential Bugs rule set
+potential-bugs:
+  # Add specific configurations if needed
+  active: true
+
+# Performance rule set
+performance:
+  # Add specific configurations if needed
+  active: true
+
+# Comments rule set
+comments:
+  # Add specific configurations if needed
+  active: true
+
+# Code Smell rule set
+codesmell:
+  # Add specific configurations if needed
+  active: true
+
+# Formatting rule set - often handled by Ktlint, but Detekt has some too
+formatting:
+  active: true # If you use Ktlint for all formatting, you might set this to false
+  # Indentation: # Example configuration for indentation
+  #   active: true
+  #   indentSize: 4
+  #   continuationIndentSize: 4
+
+# Naming rule set
+naming:
+  # Add specific configurations if needed
+  active: true
+
+# Exceptions rule set
+exceptions:
+  # Add specific configurations if needed
+  active: true
+
+# Android rule set (if you add the detekt-rules-android dependency)
+# android:
+#   active: true

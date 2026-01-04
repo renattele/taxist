@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Welcome Step -->
+  <string name="onboarding_welcome_title">Welcome to Taxist</string>
+  <string name="onboarding_welcome_subtitle">Your intelligent AI companion</string>
+  <string name="onboarding_get_started">Get Started</string>
+
+  <!-- Feature Cards -->
+  <string name="feature_ai_title">Powerful AI</string>
+  <string name="feature_ai_desc">Chat with GPT-4, Claude, and other leading AI models</string>
+  <string name="feature_providers_title">Multiple Providers</string>
+  <string name="feature_providers_desc">Configure custom AI providers and endpoints</string>
+  <string name="feature_assistant_title">Always Available</string>
+  <string name="feature_assistant_desc">Access your AI assistant from anywhere on your device</string>
+
+  <!-- Provider Setup -->
+  <string name="provider_setup_title">Configure Your AI</string>
+  <string name="provider_setup_desc">Connect to your preferred AI service</string>
+  <string name="provider_name_label">Provider Name</string>
+  <string name="provider_name_hint">e.g., OpenAI, Claude</string>
+  <string name="provider_model_label">Model</string>
+  <string name="provider_model_hint">e.g., gpt-4, claude-3-opus</string>
+  <string name="provider_api_key_label">API Key</string>
+  <string name="provider_api_key_hint">Enter your API key</string>
+  <string name="provider_base_url_label">Base URL (Optional)</string>
+  <string name="provider_base_url_hint">Custom API endpoint</string>
+  <string name="provider_capabilities">Capabilities</string>
+  <string name="provider_capabilities_desc">Select the features this provider supports</string>
+  <string name="badge_tools">Tools</string>
+  <string name="badge_vision">Vision</string>
+  <string name="action_continue">Continue</string>
+  <string name="action_saving">Saving…</string>
+
+  <!-- Permissions -->
+  <string name="permissions_title">Almost There!</string>
+  <string name="permissions_desc">One final step to unlock the full experience</string>
+  <string name="permission_assistant_title">Default Assistant</string>
+  <string name="permission_assistant_desc">Set Taxist as your default digital assistant to access it from anywhere on your device</string>
+  <string name="permission_granted">Enabled</string>
+  <string name="permission_grant">Enable</string>
+  <string name="action_complete_setup">Complete Setup</string>
+
+  <!-- Navigation -->
+  <string name="cd_go_back">Go back</string>
+</resources>

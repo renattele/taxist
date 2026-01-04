@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- ProvidersScreen -->
+  <string name="providers_title">AI Providers</string>
+  <string name="cd_add_provider">Add Provider</string>
+  <string name="cd_edit">Edit</string>
+  <string name="cd_delete">Delete</string>
+
+  <!-- Empty State -->
+  <string name="providers_empty_title">No AI Providers</string>
+  <string name="providers_empty_desc">No AI providers configured.\nTap + to add one!</string>
+  <string name="providers_empty_action">Tap + to add provider</string>
+
+  <!-- Provider Form -->
+  <string name="provider_dialog_title_edit">Edit Provider</string>
+  <string name="provider_dialog_title_add">Add AI Provider</string>
+  <string name="provider_display_name_label">Display Name</string>
+  <string name="provider_model_label">Model</string>
+  <string name="provider_api_key_label">API Key</string>
+  <string name="provider_base_url_label">Base URL (optional)</string>
+  <string name="provider_tools_support">Enable Tools Support</string>
+  <string name="provider_tools_support_desc">Allow AI to use built-in functions and MCP tools</string>
+  <string name="provider_vision_support">Enable Vision Support</string>
+  <string name="provider_vision_support_desc">Allow AI to analyze images and screenshots</string>
+  <string name="action_cancel">Cancel</string>
+  <string name="action_update">Update</string>
+  <string name="action_add">Add</string>
+</resources>

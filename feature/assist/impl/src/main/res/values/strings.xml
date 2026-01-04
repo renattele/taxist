@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="assistant_service_name">Taxist Assistant</string>
+  <string name="assistant_summary">AI-powered assistant with screen context</string>
+
+  <!-- AssistantScreen -->
+  <string name="cd_clear_conversation">Clear conversation</string>
+  <string name="cd_screenshot">Screenshot</string>
+  <string name="label_screenshot">Screenshot</string>
+  <string name="cd_stop">Stop</string>
+  <string name="cd_send">Send</string>
+  <string name="cd_completed">Completed</string>
+  <string name="cd_failed">Failed</string>
+  <string name="label_screen">Screen</string>
+  <string name="hint_ask_anything">Ask anything…</string>
+
+  <!-- Status Messages -->
+  <string name="status_thinking">Thinking…</string>
+  <string name="status_response">Response</string>
+  <string name="status_error">Error</string>
+  <string name="error_prefix">Error: %1$s</string>
+</resources>

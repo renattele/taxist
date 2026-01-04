@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "169580974824",
+    "project_id": "taxist-ad929",
+    "storage_bucket": "taxist-ad929.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169580974824:android:5bad73681d483f80916f5d",
+        "android_client_info": {
+          "package_name": "ru.renattele.taxist.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADTV6sCnwnJaD0sQ8J8MTYXgcJNPINf4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

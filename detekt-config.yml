@@ -1,0 +1,80 @@
+config:
+  validation: true
+  warningsAsErrors: false
+  excludes: ''
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: [ 'Composable' ]
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9]*'
+  MatchingDeclarationName:
+    active: false
+
+complexity:
+  TooManyFunctions:
+    ignoreAnnotated: [ 'Preview' ]
+    thresholdInFiles: 20
+    thresholdInClasses: 20
+    thresholdInInterfaces: 20
+  LongParameterList:
+    active: false
+    ignoreDefaultParameters: true
+  LongMethod:
+    threshold: 150
+    ignoreAnnotated: [ 'Composable' ]
+  CyclomaticComplexMethod:
+    threshold: 25
+    ignoreAnnotated: [ 'Composable' ]
+  NestedBlockDepth:
+    threshold: 6
+
+style:
+  UnusedPrivateMember:
+    ignoreAnnotated: [ 'Preview', 'PreviewLightDark' ]
+  MagicNumber:
+    active: false
+  UnusedImports:
+    active: true
+  ReturnCount:
+    max: 10
+  ForbiddenComment:
+    allowedPatterns: 'TODO:'
+  ForbiddenMethodCall:
+    active: true
+    methods: [
+      'kotlin.runCatching',
+      'kotlin.Result.Companion.success',
+      'kotlin.Result.Companion.failure'
+    ]
+  MaxLineLength:
+    maxLineLength: 150
+  WildcardImport:
+    active: true
+    excludeImports: [ 'org.junit.Assert.*' ]
+  UnusedParameter:
+    ignoreAnnotated: [ 'Composable', 'Preview' ]
+  UseCheckOrError:
+    active: false
+
+comments:
+  CommentOverPrivateFunction:
+    active: false
+  CommentOverPrivateProperty:
+    active: false
+  UndocumentedPublicClass:
+    active: false
+  UndocumentedPublicFunction:
+    active: false
+  UndocumentedPublicProperty:
+    active: false
+
+exceptions:
+  TooGenericExceptionCaught:
+    active: false
+  TooGenericExceptionThrown:
+    active: false
+  SwallowedException:
+    active: false
+  PrintStackTrace:
+    active: true

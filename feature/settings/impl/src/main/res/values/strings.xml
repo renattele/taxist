@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- UnifiedSettingsScreen -->
+  <string name="settings_title">Settings</string>
+  <string name="tab_chat">Chat</string>
+  <string name="tab_providers">Providers</string>
+  <string name="tab_tools">Tools</string>
+  <string name="fab_add_provider">Add Provider</string>
+  <string name="fab_add_server">Add Server</string>
+  <string name="fab_add">Add</string>
+
+  <!-- ChatTabContent -->
+  <string name="chat_section_title">System Prompt</string>
+  <string name="chat_section_subtitle">Customize how the AI behaves</string>
+  <string name="chat_customize_title">Customize Assistant Behavior</string>
+  <string name="chat_customize_desc">Set a custom system prompt to define how the AI assistant should behave. Leave empty to use the default assistant prompt.</string>
+  <string name="chat_system_prompt_label">System Prompt</string>
+  <string name="chat_system_prompt_hint">You are a helpful assistant that…</string>
+  <string name="chat_tips_title">Tips for System Prompts</string>
+  <string name="chat_tips_desc">Be specific about the assistant\'s role, tone, and expertise. For example: \"You are a friendly coding tutor who explains concepts simply.\"</string>
+
+  <!-- Rerun Onboarding -->
+  <string name="onboarding_rerun_title">Rerun Onboarding</string>
+  <string name="onboarding_rerun_desc">Go through the setup wizard again to reconfigure providers and permissions</string>
+
+  <!-- ProvidersTabContent -->
+  <string name="providers_section_title">AI Providers</string>
+  <string name="providers_configured">%1$d configured</string>
+  <string name="providers_empty_title">No AI Providers</string>
+  <string name="providers_empty_desc">Add your first AI provider to start chatting.\nSupports OpenAI, Anthropic, and more.</string>
+  <string name="providers_empty_action">Tap + to add provider</string>
+  <string name="cd_selected">Selected</string>
+  <string name="badge_tools">Tools</string>
+  <string name="badge_vision">Vision</string>
+  <string name="cd_edit">Edit</string>
+  <string name="cd_delete">Delete</string>
+
+  <!-- Provider Form -->
+  <string name="provider_dialog_title_edit">Edit Provider</string>
+  <string name="provider_dialog_title_add">Add AI Provider</string>
+  <string name="provider_dialog_subtitle_edit">Update provider settings</string>
+  <string name="provider_dialog_subtitle_add">Configure a new AI provider</string>
+  <string name="provider_display_name_label">Display Name</string>
+  <string name="provider_display_name_hint">My OpenAI Provider</string>
+  <string name="provider_model_label">Model</string>
+  <string name="provider_model_hint">gpt-4, claude-3-opus, etc.</string>
+  <string name="provider_api_key_label">API Key</string>
+  <string name="provider_api_key_hint">sk-…</string>
+  <string name="provider_base_url_label">Base URL (optional)</string>
+  <string name="provider_base_url_hint">https://api.openai.com/v1</string>
+  <string name="provider_capabilities">Capabilities</string>
+  <string name="provider_capabilities_desc">Select the features this provider supports</string>
+  <string name="action_cancel">Cancel</string>
+  <string name="action_add_provider">Add Provider</string>
+  <string name="action_update">Update</string>
+
+  <!-- ToolsTabContent -->
+  <string name="tools_builtin_title">Built-in Tools</string>
+  <string name="tools_builtin_subtitle">Native Android capabilities</string>
+  <string name="tools_api_keys_title">API Keys</string>
+  <string name="tools_api_keys_subtitle">External service credentials</string>
+  <string name="tools_mcp_title">MCP Servers</string>
+  <string name="tools_mcp_subtitle">%1$d remote connections</string>
+
+  <!-- MCP Server -->
+  <string name="mcp_settings_title">MCP Settings</string>
+  <string name="mcp_section_builtin">Built-in Android Tools</string>
+  <string name="mcp_section_remote">Remote MCP Servers</string>
+  <string name="mcp_empty_title">No MCP Servers</string>
+  <string name="mcp_empty_desc">No MCP servers configured.\nTap + to add one!</string>
+  <string name="mcp_empty_desc_extended">Add remote servers to extend AI capabilities</string>
+  <string name="cd_add_server">Add MCP Server</string>
+  <string name="cd_test_connection">Test Connection</string>
+  <string name="mcp_server_name_label">Server Name</string>
+  <string name="mcp_server_name_hint">My MCP Server</string>
+  <string name="mcp_url_label">URL</string>
+  <string name="mcp_url_hint">https://example.com/mcp</string>
+  <string name="mcp_url_hint_sse">https://example.com/sse</string>
+  <string name="mcp_transport_type">Transport Type</string>
+  <string name="mcp_transport_sse">SSE (Server-Sent Events)</string>
+  <string name="mcp_transport_sse_short">SSE</string>
+  <string name="mcp_transport_http">HTTP</string>
+  <string name="mcp_timeout_label">Timeout (ms)</string>
+  <string name="mcp_timeout_hint">15000</string>
+  <string name="mcp_headers_label">Headers (optional)</string>
+  <string name="mcp_headers_hint">Authorization: Bearer your-token\nX-Custom-Header: value</string>
+  <string name="mcp_headers_hint_short">Authorization: Bearer token\nX-Custom: value</string>
+  <string name="mcp_headers_supporting">One header per line in \'Key: Value\' format</string>
+  <string name="mcp_dialog_title_edit">Edit MCP Server</string>
+  <string name="mcp_dialog_title_add">Add MCP Server</string>
+  <string name="mcp_dialog_subtitle_edit">Update server configuration</string>
+  <string name="mcp_dialog_subtitle_add">Configure a new remote server</string>
+  <string name="action_add_server">Add Server</string>
+  <string name="action_add">Add</string>
+  <string name="transport_prefix">Transport: %1$s</string>
+  <string name="error_prefix">Error: %1$s</string>
+
+  <!-- Status -->
+  <string name="status_testing">Testing…</string>
+  <string name="status_connected">Connected</string>
+  <string name="status_error">Error</string>
+  <string name="status_disconnected">Disconnected</string>
+  <string name="status_offline">Offline</string>
+
+  <!-- Exa Search -->
+  <string name="exa_title">Exa Search</string>
+  <string name="exa_configured">API key configured</string>
+  <string name="exa_required">API key required</string>
+  <string name="exa_active">Active</string>
+  <string name="exa_desc">Required for AI-powered web search. Get your key from exa.ai</string>
+  <string name="exa_api_key_label">API Key</string>
+  <string name="exa_api_key_hint">Enter your Exa API key</string>
+</resources>
